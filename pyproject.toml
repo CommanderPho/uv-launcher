@@ -1,0 +1,19 @@
+[project]
+name = "uv-launcher"
+version = "0.1.0"
+description = "Auto-discover scripts from pyproject.toml and generate platform-specific launcher scripts"
+readme = "README.md"
+authors = [
+    { name = "Pho Hale", email = "PhoHale@gmail.com" }
+]
+requires-python = ">=3.9.13"
+dependencies = [
+    "tomli>=2.0.0; python_version < '3.11'",
+]
+
+[project.scripts]
+uv-launcher = "uv_launcher:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
