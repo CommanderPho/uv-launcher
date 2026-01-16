@@ -38,7 +38,7 @@ def generate_sh_script(name: str, entry_point: str, project_path: Path) -> str:
     """
     return f"""#!/bin/sh
 cd "$(dirname "$0")/.." || exit
-uv run {entry_point} "$@"
+uv run {name} "$@"
 """
 
 
@@ -55,7 +55,7 @@ def generate_bat_script(name: str, entry_point: str, project_path: Path) -> str:
     """
     return f"""@echo off
 cd /d "%~dp0.."
-uv run {entry_point} %*
+uv run {name} %*
 """
 
 
@@ -72,7 +72,7 @@ def generate_ps1_script(name: str, entry_point: str, project_path: Path) -> str:
     """
     return f"""$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location (Join-Path $scriptDir "..")
-uv run {entry_point} $args
+uv run {name} $args
 """
 
 

@@ -1,27 +1,3 @@
----
-name: UV Launcher Tool Implementation
-overview: Implement a complete UV tool that discovers scripts from pyproject.toml, generates platform-specific launcher scripts, and provides a list command. The tool will use `uv run` internally and support nested script paths.
-todos:
-  - id: update-dependencies
-    content: Update pyproject.toml with required dependencies (tomli for TOML parsing, handle Python version compatibility)
-    status: completed
-  - id: implement-discover
-    content: Implement discover.py with functions to parse pyproject.toml and extract project.scripts section, supporting nested paths
-    status: completed
-  - id: implement-generator
-    content: Implement generator.py with platform detection and launcher script generation (.sh, .bat, .ps1 templates)
-    status: completed
-  - id: implement-cli
-    content: Implement cli.py with argparse for generate and list commands, including path argument support
-    status: completed
-  - id: update-main
-    content: Update __init__.py main() function to integrate CLI parser
-    status: completed
-  - id: update-readme
-    content: Update README.md with usage instructions and examples
-    status: completed
----
-
 # UV Launcher Tool Implementation
 
 ## Overview
