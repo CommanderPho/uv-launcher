@@ -105,3 +105,21 @@ powershell scripts\my-script.ps1
 - Python >= 3.9.13
 - UV (https://docs.astral.sh/uv)
 - `tomli` (automatically installed for Python < 3.11)
+
+
+## Test Scripts
+```
+
+uv-launcher generate --path "C:\Users\pho\repos\EmotivEpoc\ACTIVE_DEV\stream_viewer"
+"C:\Users\pho\repos\EmotivEpoc\ACTIVE_DEV\continuous_video_recorder"
+"C:\Users\pho\repos\EmotivEpoc\ACTIVE_DEV\emotiv-lsl"
+"C:\Users\pho\repos\EmotivEpoc\ACTIVE_DEV\lab-recorder-python"
+"C:\Users\pho\repos\EmotivEpoc\ACTIVE_DEV\PhoLogToLabStreamingLayer"
+uv-launcher generate --path "C:\Users\pho\repos\EmotivEpoc\ACTIVE_DEV\python_xdf_streamer"
+
+
+uv-launcher generate --path "C:\Users\pho\repos\EmotivEpoc\ACTIVE_DEV\emotiv-lsl"
+uv-launcher generate --path "C:\Users\pho\repos\EmotivEpoc\ACTIVE_DEV\emotiv-lsl"
+
+
+```
